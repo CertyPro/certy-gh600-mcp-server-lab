@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "certy-gh600": {
+      "command": "npx",
+      "args": ["tsx", "src/index.ts"]
+    }
+  }
+}
